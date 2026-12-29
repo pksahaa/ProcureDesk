@@ -582,6 +582,13 @@ body:not(.nav-compact) .nav-group.shut .nav-list{display:none}
 .clr3121{position:absolute;right:5px;top:5px;height:38px}.find312:has(.clr3121:not([hidden])) input{padding-right:100px}.find312 input::-webkit-search-cancel-button{display:none}.sbox input{padding-right:104px}
 @media(min-width:721px){.in360 .ad-input #aq{flex-basis:100%}.in360 .aqx{height:48px;padding:0 16px}.in360 .two310{flex:1 1 0}}
 @media(max-width:720px){.in360 .aqx{padding:0;border-radius:50%;width:40px;min-width:40px;height:40px;margin:2px}.in360 .aqx span{display:none}}
+
+/* v3.12.2 */
+.prov3122{display:inline-flex;max-width:100%;gap:4px;padding:4px;margin-bottom:14px;border-radius:11px;background:var(--sunk)}.prov3122>*{display:inline-flex;align-items:center;min-height:44px;padding:4px 16px;border:0;border-radius:8px;background:none;color:var(--accent);font:600 15px/1.3 var(--ui)}.prov3122 button{cursor:pointer;text-decoration:underline;text-underline-offset:4px}.prov3122 .on{background:var(--surface);color:var(--text)}.hand311:empty{display:none}@media print{.prov3122{display:none}}
+
+/* v3.13.0 */
+.law313{margin:14px 0 0;max-width:none}@media(max-width:720px){.law313 input{font-size:16px}}
+#lawbody:has(>.sr){padding-top:20px}
 </style>
 </head>
 <body>
@@ -630,7 +637,7 @@ body:not(.nav-compact) .nav-group.shut .nav-list{display:none}
 <header class="top"><div class="top-in"><a class="ib" id="bk" href="#home" aria-label="ফিরুন" hidden><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><a class="brand" href="#home" aria-label="ProcureDesk — General Edition"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-procuredesk"/></svg><span class="brand-text"><b>ProcureDesk</b><span class="brand-edition">General Edition</span></span></a><p id="bt"></p>
 <div class="tools"><div id="ba"></div><div id="readtools" hidden><button class="readbtn read-pane" data-do="panetoggle" title="তালিকা লুকান" aria-label="তালিকা লুকান" aria-controls="pane" aria-expanded="true"><svg class="i" aria-hidden="true"><use href="#i-columns"/></svg></button><button class="readbtn" data-do="focusread" title="পূর্ণ স্ক্রিন পড়ুন / ফিরে আসুন" aria-label="পূর্ণ স্ক্রিন পড়ুন"><svg class="i" aria-hidden="true"><use href="#i-expand"/></svg></button><button class="readbtn" data-do="printpage" title="প্রিন্ট অথবা PDF" aria-label="প্রিন্ট অথবা PDF"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg></button></div><button class="ib" id="aa" data-do="aa" title="সেটিংস" aria-label="সেটিংস" hidden><svg class="i" aria-hidden="true"><use href="#i-type"/></svg></button><a class="ib" id="bs" href="#search" aria-label="খুঁজুন"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg></a></div></div></header>
 <main id="main" tabindex="-1"><div class="load"><p class="muted" id="ld">খুলছে…</p></div></main>
-<footer class="app-credit"><a href="#sources">ProcureDesk · General Edition · v3.12.1</a><span lang="en" class="developer-credit">Developed by PK Saha © 2026</span></footer>
+<footer class="app-credit"><a href="#sources">ProcureDesk · General Edition · v3.13.0</a><span lang="en" class="developer-credit">Developed by PK Saha © 2026</span></footer>
 </div>
 <dialog id="sheet" aria-label="সেটিংস"><div class="sh-in"><div class="hd2"><h2 lang="bn">সেটিংস</h2><button class="ib" data-do="close" aria-label="বন্ধ করুন"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div><div data-ctl></div></div></dialog>
 <dialog id="big" aria-label="ছক"><div class="hd2"><h2>ছক</h2><button class="ib" data-do="close" aria-label="বন্ধ করুন"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></div><div class="bb"></div></dialog>
@@ -2999,7 +3006,7 @@ function qaBody(a,plain13=false){
  trail+='<div class="qafact"><span>'+label+'</span><button class="ad-link" data-do="qaPriceReset">বদলান</button></div>';
  if(a.price==="same")keys.push("149");
  }
- if(plain13)return [a.q,...facts13,"শর্তসাপেক্ষ উত্তর",answer,...steps.map((x,i)=>bn(i+1)+". "+x),"সূত্র",...(tie?["তফসিল ১১ · ৬(৩), বিধি ১১৮(৩১)–(৩৩)"]:[]),...keys.map(k=>ref(k).l),"ProcureDesk v3.12.1 · স্থানীয় কপি। বিধির কার্যকারিতা ও দরপত্রের শর্ত যাচাই করুন।"].join("\n");
+ if(plain13)return [a.q,...facts13,"শর্তসাপেক্ষ উত্তর",answer,...steps.map((x,i)=>bn(i+1)+". "+x),"সূত্র",...(tie?["তফসিল ১১ · ৬(৩), বিধি ১১৮(৩১)–(৩৩)"]:[]),...keys.map(k=>ref(k).l),"ProcureDesk v3.13.0 · স্থানীয় কপি। বিধির কার্যকারিতা ও দরপত্রের শর্ত যাচাই করুন।"].join("\n");
  const next13=!tie?"":!a.equal?'<button class="btn" data-do="qaSame">কারিগরি স্কোরও সমান</button>':!a.price?'<h3>উদ্ধৃত দরও কি সমান?</h3><div class="ad-chips"><button data-do="qaPriceSame">হ্যাঁ, সমান</button><button data-do="qaPriceDiff">না, আলাদা</button></div>':"";
  return trail+'<section class="qaconclusion"><strong>শর্তসাপেক্ষ উত্তর</strong><h3>'+esc(answer)+'</h3></section>'+next13+'<h3>করণীয়</h3><ol>'+steps.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ol><h3>আইনগত সূত্র</h3><div class="ad-chips">'+(tie?'<a href="#rule-118-sub-33">বিধি ১১৮(৩৩)</a><a href="#rule-118-sub-31">১১৮(৩১)</a><a href="#rule-118-sub-32">১১৮(৩২)</a>':'')+keys.map(k=>{const z=ref(k);return '<a href="#'+z.h+'">'+esc(z.l)+'</a>'}).join("")+'</div>'+(tie?'<details><summary>তফসিল ১১ · ৬(৩) ও বিধি ১১৮-এর মূল পাঠ</summary><p>'+esc(D.schedules[10].x.find(x=>x.p===244&&x.t?.startsWith("(৩) দুই বা"))?.t||"তফসিল ১১ দেখুন")+'</p>'+["33","31","32"].map(k=>"<p>"+esc(subrule(118,k))+"</p>").join("")+'</details>':'')+'<p class="small muted">সংযুক্ত PPR ২০২৬ · কার্যকারিতা ও আপনার দরপত্রের শর্ত <a href="#sources">মিলিয়ে নিন</a>।</p>'+' <button class="ad-link" data-do="qaCopy13">সূত্রসহ কপি করুন</button> · <a class="ad-link" href="#case-'+a.id+'">বিস্তারিত গাইড</a>'+sources12(a,n);
 }
@@ -3344,7 +3351,7 @@ sch(n, pg, r) {
     P && ["exp", "সহজ ব্যাখ্যা", `<div class="parts">${P.map(p => `<details class="part"><summary><span>${p.h}</span>${ico("down")}</summary><div class="in">${p.t ? table(p.t) : ""}<ul class="bul">${p.b.map(x => `<li>${linkify(x)}</li>`).join("")}</ul></div></details>`).join("")}</div>${revBox("sch-" + n)}`],
     ["rel", "সংশ্লিষ্ট বিধি", `<ul class="list">${rs.map(ruleRow).join("")}</ul>`]])}`);
 },
-laws(tab) {
+laws(tab, only) {
   const T = tab === "acts" ? 1 : tab === "schedules" ? 2 : tab === "std" ? 3 : 0, ch = /^c[1-9]$/.test(tab) ? +tab[1] : 0;
   const nav = `<nav class="seg" aria-label="আইন-বিধির ভাগ"><a href="#laws-acts" ${T === 1 ? "aria-current=true" : ""}>আইন</a><a href="#laws" ${T ? "" : "aria-current=true"}>বিধি</a><a href="#laws-schedules" ${T === 2 ? "aria-current=true" : ""}>তফসিল</a><a href="#laws-std" ${T === 3 ? "aria-current=true" : ""}>ITT ও GCC</a></nav>`;
   const readBtn = (k, t) => `<p style="margin:12px 0"><a class="btn" href="#read-${k}">${ico("book")}${t}</a></p>`;
@@ -3352,7 +3359,9 @@ laws(tab) {
     : T === 3 ? `<p style="margin-top:24px">আটটি আদর্শ দরপত্র দলিলের (STD) ITT ও GCC-র পূর্ণাঙ্গ পাঠ, প্রতিটি ধারার সঙ্গে PPR 2026-এর সংশ্লিষ্ট বিধি।</p><p class="muted" style="margin-top:8px">দলিলগুলো ${D.std.v} অনুযায়ী প্রণীত। PPR 2026-এর নতুন STD প্রকাশিত হলে এখানে তা যোগ করা হবে এবং দুই সংস্করণের পার্থক্য দেখানো হবে।</p><p style="margin:16px 0"><a class="btn" href="#std-diff">${ico("columns")}PPR 2026-এর সঙ্গে সকল অমিল</a></p><ul class="list">${D.std.docs.map(d => `<li><a class="row" href="#std-${d.k}"><span class="t"><b>${d.c}</b><span>${d.t}${d.w ? ", " + d.w : ""}</span></span>${ico("right")}</a></li>`).join("")}</ul>`
     : T === 2 ? `<ul class="list" style="margin-top:24px">${D.schedules.map(s => `<li><a class="row" href="#sch-${s.n}"><span class="num">${bn(s.n)}</span><span class="t"><b>${esc(s.t)}</b><span>${pages(s.p, PPR)}</span></span>${ico("right")}</a></li>`).join("")}</ul>`
     : `<div style="margin-top:16px">${CHAP.slice(1).map((c, i) => { const rs = D.rules.filter(r => r.c === i + 1); return `<details ${ch === i + 1 || (!ch && i === 3) ? "open" : ""} class="kv" id="c${i + 1}"><summary style="padding:12px 0;color:var(--text)"><span style="flex:1">অধ্যায় ${bn(i + 1)}: ${c}</span><span class="muted small">বিধি ${bn(rs[0].n)}${rs.length > 1 ? "–" + bn(rs.at(-1).n) : ""}</span></summary>${readBtn("c" + (i + 1), "সম্পূর্ণ অধ্যায় একত্রে পড়ুন")}<ul class="list">${rs.map(r => ruleRow(r.n)).join("")}</ul></details>` }).join("")}</div>`;
-  return page(`<h1>${uiTitle("laws")}</h1><div style="margin-top:16px">${nav}</div>${body}`, "narrow");
+  if (ch) lawQ = "";
+  const inner = lawQ.trim() ? lawFind313([1,0,2,3][T]) : body; if (only) return inner;
+  return page(`<h1>${uiTitle("laws")}</h1><div style="margin-top:16px">${nav}</div><div class="find312 law313">${ico("search")}<input id="lf" type="search" autocomplete="off" enterkeyhint="search" aria-label="আইন ও বিধিতে খুঁজুন" placeholder="নাম, বিষয় বা নম্বর লিখুন" value="${esc(lawQ)}"><button type="button" class="clr3121" data-do="lfclear" aria-label="লেখা মুছুন"${lawQ ? "" : " hidden"}>${ico("x")}<span>মুছুন</span></button></div><div id="lawbody">${inner}</div>`, "narrow");
 },
 std(d, k) {
   if (d === "diff") { const L = D.std.topics.filter(t => forDoc(t, "", "!").length); return page(`<h1>${uiTitle("compare")}</h1>${cmpTabs(true)}<p class="muted" style="margin-top:8px">বর্তমান আদর্শ দরপত্র দলিলগুলো (STD) ${D.std.v} অনুযায়ী প্রণীত। যেসব ধারা PPR 2026 বা সংশোধিত আইনের সঙ্গে মেলে না, সেগুলো নিচে দেওয়া হলো।</p>${["i", "g"].map(k => `<section class="sec"><h2>${KN[k]}</h2>${L.filter(t => t.id[0] === k).map(t => `<div class="df"><h3>${a(t.id + "~" + pickDoc(t, (forDoc(t, "", "!")[0].d || [])[0]), `${nos(t)}: ${esc(t.t)}`)}</h3>${forDoc(t, "", "!").map(x => `<p>${linkify(x.t)}</p><p class="muted small">${(x.d || Object.keys(t.n)).map(d => DM[d].c).join(", ")}</p>`).join("")}</div>`).join("")}</section>`).join("")}`) }
@@ -3541,6 +3550,33 @@ function pdTable(){
  <div class="btns"><button class="btn" data-do="pdexport">তালিকা সংরক্ষণ (JSON)</button><a class="btn" href="https://bppa.gov.bd/standard-documents/online-standard-tender-document.html" target="_blank" rel="noopener noreferrer">BPPA-তে STD দেখুন ↗</a></div><p class="small muted">JSON ফাইলে শুধু দলিলের পরিচিতি থাকবে। এটি দিয়ে অ্যাপ আপডেট করা যাবে না।</p></section>`
 }
 
+/* the search box of the Act and Rules page: names and numbers first, then the provisions whose text matches */
+let lawQ="",LAWS313=null;
+const LAWT313=[["laws-acts","আইন"],["laws","বিধি"],["laws-schedules","তফসিল"],["laws-std","ITT ও GCC"]];
+function lawItems313(){
+ if(LAWS313)return LAWS313;
+ const it=(h,n,t,sub="",kind="")=>({h,n,t,sub,kind,a:norm(t+" "+sub)});
+ return LAWS313=[
+  [...D.ppa.s.map(x=>it("ppa-"+pid(x.n),x.n==="0"?"":x.n,plain(x.t),"আইন, ২০০৬ (সংশোধিত ২০২৬)")),...["112","41"].flatMap(a=>D.acts.filter(x=>x.a===a).map(x=>it("act"+a+"-"+x.n,x.n,x.t,a==="41"?"সংশোধন আইন":"২য় সংশোধন আইন")))],
+  D.rules.map(r=>it("rule-"+r.n,r.n,r.t)),
+  D.schedules.map(x=>it("sch-"+x.n,x.n,x.t)),
+  [...D.std.docs.map(d=>it("std-"+d.k,"",d.c,d.t+(d.w?", "+d.w:""))),...D.std.topics.map(t=>({...it(t.id,"",t.t,nos(t)+(t.e?" · "+t.e:""),t.id[0]),ns:Object.keys(t.n).filter(d=>!DM[d].q).flatMap(d=>t.n[d].map(k=>String(+k.slice(1))))}))]
+ ];
+}
+/* [names and numbers, text] for each of the four parts */
+function lawHits313(q){
+ const nq=norm(q),m=nq.match(/^(?:(বিধি|rule|bidhi|ধারা|section|dhara|তফসিল|schedule|tofsil|itt|gcc) ?)?(\d{1,3}(?:ক)?)(?: \d+)*$/),ws=nq.split(" ").filter(Boolean),I=lawItems313();
+ if(m){
+  const k=m[1]||"",part=/^(ধ|sec|dh)/.test(k)?0:/^(ব|rule|bidhi)/.test(k)?1:/^(ত|sch|tof)/.test(k)?2:k?3:-1,ex=x=>x.ns?x.ns.includes(m[2])&&(part!==3||x.kind===k[0]):norm(x.n)===m[2];
+  return I.map((L,i)=>part>=0&&part!==i?[[],[]]:[L.filter(ex).concat(!k&&i<3&&m[2].length<3?L.filter(x=>!ex(x)&&norm(x.n).startsWith(m[2])):[]),[]]);
+ }
+ const found=search(q),R=new Map(found.res.map((r,i)=>[r.e.h,i])),named=x=>ws.every(w=>x.a.includes(w))||nq.length>2&&found.out.length&&found.out.every(g=>g.some(w=>has(x.a,w)));
+ return I.map(L=>{const t=L.filter(named),T=new Set(t);return [t,nq.length<2?[]:L.filter(x=>!T.has(x)&&R.has(x.h)).sort((a,b)=>R.get(a.h)-R.get(b.h))]});
+}
+function lawFind313(T){
+ const H=lawHits313(lawQ),[a,b]=H[T],row=x=>'<li><a class="row" href="#'+x.h+'">'+(T===3?"":'<span class="num">'+bn(x.n)+'</span>')+'<span class="t"><b>'+esc(x.t)+'</b>'+(x.sub?'<span>'+esc(x.sub)+'</span>':"")+'</span>'+ico("right")+'</a></li>',grp=(h,L)=>L.length?'<section class="sec"><h2>'+h+' <span class="small muted">'+bn(L.length)+'টি</span></h2><ul class="list">'+L.map(row).join("")+'</ul></section>':"",o=LAWT313.map(([h,l],i)=>[h,l,H[i][0].length+H[i][1].length,i]).filter(x=>x[3]!==T&&x[2]);
+ return '<p class="sr" role="status">'+bn(a.length+b.length)+'টি মিল</p>'+(a.length||b.length?grp("নাম বা নম্বরে মিল",a)+grp("পাঠে মিল",b):'<p class="empty">'+LAWT313[T][1]+' অংশে মিল পাওয়া যায়নি।</p>')+(o.length?'<section class="sec"><h2>অন্য অংশে মিল</h2><div class="chips">'+o.map(([h,l,n])=>'<a class="chip" href="#'+h+'">'+l+' · '+bn(n)+'</a>').join("")+'</div></section>':"");
+}
 const ruleRow = n => { const r = D.rules[n - 1]; return `<li><a class="row" href="#rule-${n}"><span class="num">${bn(n)}</span><span class="t"><b>${esc(r.t)}</b></span>${ico("right")}</a></li>` };
 const preview = r => { let m; if (r.id.startsWith("x-")) return limTable(C.tables.find(x => "x-" + x.id === r.id)); if (r.id.startsWith("q-")) return faqBody(ASK.byId[r.id]); if (m = r.id.match(/^m-(\w+)$/)) return limTable(C.limits.find(x => x.id === m[1])); if (TM[r.id]) { const t = TM[r.id], w = x => x.d ? x.d.map(d => DM[d].c).join(", ") + ": " : ""; return `<p>${esc(t.g)}</p>${["!", "+"].map(k => forDoc(t, "", k).map(x => `<p style="margin-top:8px"><b>${k === "!" ? "অমিল" : "PPR 2026 অনুযায়ী"}</b>, ${w(x)}${linkify(x.t)}</p>`).join("")).join("")}<p style="margin-top:8px">${tRefs(t).map(x => a(x.h, x.l)).join(", ")}</p>` } if (m = r.id.match(/^s-(\d+)$/)) return `<ul class="bul">${C.summaries[m[1]].map(x => `<li>${linkify(x)}</li>`).join("")}</ul>`; if (m = r.id.match(/^t-(\d+)$/)) { const t = D.sched2[m[1]]; return `${t.v.map(linkify).join("<br>")}<br><a href="#sch-2-r${t.n}">তফসিল-২-এর সারি</a>` } const c = D.compare.find(x => x.id === r.id); return c ? `২০২৫: ${esc(c.a)}<br>২০২৬: ${linkify(c.b)}` : "" };
 
@@ -3764,6 +3800,8 @@ const GEM311="Google account দিয়ে free API key নিয়ে এক
 function pick370(r){
  return '<section class="live302" data-phase="pick"><h2>AI Assist কীভাবে ব্যবহার করবেন?</h2><p class="small muted">গোপন তথ্য থাকলে আগে প্রশ্ন থেকে মুছে নিন।</p><div class="two370"><div><h3>Gemini key দিয়ে</h3><b class="tag311">বিনামূল্যে</b><p>'+GEM311+'</p><a class="btn pri" href="#aikey">Gemini key যোগ করুন</a></div><div><h3>Claude account দিয়ে</h3><b class="tag311">Free বা Paid account</b><p>'+CLA311+'</p><button type="button" class="btn pri" data-do="app311">Claude দিয়ে খুলুন</button></div></div>'+app311(r)+chat311(r)+'</section>';
 }
+/* with a key saved, Gemini answers here; the way to Claude stays in sight at every stage */
+const prov3122=r=>OFF?'<div class="prov3122" role="group" aria-label="কোন AI দিয়ে উত্তর নেবেন"><span class="on" aria-current="true">Gemini</span><button type="button" data-do="app311">Claude দিয়ে খুলুন</button></div>'+app311(r):"";
 function state302(r){
  if(!r)return "";if(r.stage==="pick")return pick370(r);
  const active=active302(r),done=r.stage==="done",ready=r.stage==="ready",failed=r.stage==="fail",partial=r.stage==="stream";
@@ -3772,12 +3810,12 @@ function state302(r){
  let tip=ready?"প্রশ্ন ও নিচের নির্বাচিত অংশগুলো "+r.provider+"-এ পাঠানো হবে। গোপন তথ্য থাকলে আগে মুছে নিন। এই ট্যাবে পরের প্রশ্নে আর সম্মতি চাওয়া হবে না।":done?"":r.msg||"";
  const meta=[details,r.docs.length?bn(r.docs.length)+"টি পাঠাংশ":"",r.attempt>1?"চেষ্টা "+bn(r.attempt):""].filter(Boolean).map(esc).join(" · ");
  const button=(id,name,pri="")=>'<button type="button" class="btn '+pri+'" data-do="'+id+'">'+name+'</button>';
- const actions=ready?button("send302","সম্মতি দিয়ে পাঠান","pri")+button("stop302","বাতিল")+(OFF?button("app311","Claude দিয়ে খুলুন"):""):active?button("stop302","থামান"):r.stage==="empty"?button("askEdit302","প্রশ্ন বদলান"):button("retry302","আবার চেষ্টা করুন")+(OFF&&failed?button("app311","Claude দিয়ে খুলুন"):"");
+ const actions=ready?button("send302","সম্মতি দিয়ে পাঠান","pri")+button("stop302","বাতিল"):active?button("stop302","থামান"):r.stage==="empty"?button("askEdit302","প্রশ্ন বদলান"):button("retry302","আবার চেষ্টা করুন");
  const docs=ready?'<details><summary>কোন তথ্য পাঠানো হবে?</summary><p>'+esc(r.q)+'</p>'+r.docs.map(d=>'<h4>'+esc(d.title)+'</h4><p>'+esc(d.text)+'</p>').join("")+'</details>':"";
- if(done)return '<section class="live302 a330" data-phase="done"><h2 class="sr" role="status">'+title+'</h2>'+answerView304(r)+'<p class="foot342 small muted">'+meta+' · '+elapsed302(r)+' <button type="button" class="ad-link" data-do="retry302">নতুন করে উত্তর নিন</button></p></section>';
- return '<section class="live302" data-phase="'+r.stage+'"><div class="row302"><div><h2 role="status" aria-live="polite">'+(active?'<span class="spin302" aria-hidden="true"></span>':done?'<span aria-hidden="true">✓ </span>':"")+title+'</h2><div class="small muted">'+meta+(r.start!=null?' · <span id="elapsed302" role="timer" aria-live="off">'+elapsed302(r)+'</span>':"")+'</div></div><div class="buttons302">'+actions+'</div></div>'+
+ if(done)return '<section class="live302 a330" data-phase="done">'+prov3122(r)+'<h2 class="sr" role="status">'+title+'</h2>'+answerView304(r)+'<p class="foot342 small muted">'+meta+' · '+elapsed302(r)+' <button type="button" class="ad-link" data-do="retry302">নতুন করে উত্তর নিন</button></p></section>';
+ return '<section class="live302" data-phase="'+r.stage+'">'+prov3122(r)+'<div class="row302"><div><h2 role="status" aria-live="polite">'+(active?'<span class="spin302" aria-hidden="true"></span>':done?'<span aria-hidden="true">✓ </span>':"")+title+'</h2><div class="small muted">'+meta+(r.start!=null?' · <span id="elapsed302" role="timer" aria-live="off">'+elapsed302(r)+'</span>':"")+'</div></div><div class="buttons302">'+actions+'</div></div>'+
  (active?'<progress aria-label="AI অনুসন্ধান চলছে"></progress>':"")+
- (tip?'<p>'+esc(tip)+'</p>':"")+docs+(OFF&&(ready||failed)?app311(r):"")+(failed&&r.code==="key"&&OFF?'<a href="#aikey">API key পরীক্ষা করুন</a>':"")+
+ (tip?'<p>'+esc(tip)+'</p>':"")+docs+""+(failed&&r.code==="key"&&OFF?'<a href="#aikey">API key পরীক্ষা করুন</a>':"")+
  (failed?failView341(r):"")+(done?answerView304(r):"")+'</section>';
 }
 /* when the AI gives no answer: what each model did, then the answer the app holds itself */
@@ -4074,7 +4112,7 @@ ltm() {
 const calcOut=()=>{const c=$("#cf");if(c){const L=[...c.querySelectorAll("input[inputmode=decimal]")];L.forEach(e=>e.setAttribute("aria-invalid",String(!blank(e.value)&&!Number.isFinite(num(e.value)))));$("#out").innerHTML=L.some(e=>e.getAttribute("aria-invalid")==="true")?invalid("চিহ্নিত ঘরে সঠিক সংখ্যা লিখুন।"):OUT[c.dataset.c]()}};
 
 /* General Edition: evaluation workspace, schema 1, offline first. User-entered data stays local. */
-const VERSION="3.12.1";
+const VERSION="3.13.0";
  const PRODUCT="ProcureDesk",COPYRIGHT="Developed by PK Saha © 2026";
 const GAZETTE="https://bppa.gov.bd/upload/publication/2026-12-24-12-38-18-Public-Procurement-Rules-2026.pdf";
 const AMENDPDF="https://bdlaws.minlaw.gov.bd/upload/act/2026-11-26-10-24-48-Act-No.-112-of-2026.pdf";
@@ -5674,6 +5712,7 @@ const DO={...BUYDO,
  qaCopy13(){if(qa29?.id&&!qa29.ref&&!qaNode(qa29)?.o)copy(qaBody(qa29,true),"সূত্রসহ উত্তর কপি হয়েছে")},
  quick3(b){toAnswer(b.dataset.q,false)},
  stage310(b){adGroup=+b.dataset.i;adOpen=adGroup-100;adLimit=8;adQuery="";adView="list";goto("analyze");$("#ad-lib")?.scrollIntoView({block:"start"})},
+ lfclear(){const f=$("#lf");f.value="";f.dispatchEvent(new Event("input",{bubbles:true}));f.focus()},
  adfclear(){const f=$("#ad-find");f.value="";f.dispatchEvent(new Event("input",{bubbles:true}));f.focus()},
  aqclear(){const f=$("#aq");f.value="";f.dispatchEvent(new Event("input",{bubbles:true}));f.focus()},
  lawgo(){cur==="home"?homeGo():adSubmit()},
@@ -5701,7 +5740,7 @@ const DO={...BUYDO,
  searchAI302(){if(aiSetup())return;const f=$("#q"),q=f.value.trim();if(!q){f.focus();toast("আগে একটি প্রশ্ন লিখুন");return}toAnswer(q,true)},
  async app311(){
   const r=run302;if(!r)return;let ok=false;try{await navigator.clipboard.writeText(r.q);ok=true}catch{}
-  if(run302!==r)return;r.app=ok?"ok":"no";paint302();$(".hand311")?.scrollIntoView({block:"center"});
+  if(run302!==r)return;r.app=ok?"ok":"no";const h=$(".hand311");if(h)h.outerHTML=app311(r);$(".hand311")?.scrollIntoView({block:"center"});
   if(ok){const w=window.open(OPEN311,"_blank");if(w)w.opener=null}else{const t=$("#q311");t?.focus();t?.select()}
  },
  async claude370(){
@@ -5806,7 +5845,7 @@ document.addEventListener("submit",e=>e.preventDefault());document.addEventListe
 let qt;
 document.addEventListener("input", e => {
   const t = e.target;
-  if(t.closest("#qt-form")){if(t.id!=="qt-upload")qtInput(t);return}if(t.dataset.mw){mwChange(t);return}if(t.dataset.pt){ptChange(t);return}if(t.closest("#ev-form")){evInput(t);return}if(t.id==="pf") { const w = norm(t.value), L = $("#pane").querySelectorAll("li"); L.forEach(x => x.hidden = !!w && (x.className === "ph" || !norm(x.textContent).includes(w))); return }
+  if(t.closest("#qt-form")){if(t.id!=="qt-upload")qtInput(t);return}if(t.dataset.mw){mwChange(t);return}if(t.dataset.pt){ptChange(t);return}if(t.closest("#ev-form")){evInput(t);return}if(t.id==="lf"){lawQ=t.value;$(".law313 .clr3121").hidden=!lawQ;$("#lawbody").innerHTML=V.laws((cur.match(/^laws-(\w+)$/)||[])[1]||"",true);return}if(t.id==="pf") { const w = norm(t.value), L = $("#pane").querySelectorAll("li"); L.forEach(x => x.hidden = !!w && (x.className === "ph" || !norm(x.textContent).includes(w))); return }
   if (t.id === "q") { S.q = t.value; S.sf = ""; showN = 25; clearTimeout(qt); qt = setTimeout(results, 90) }
   else if (t.dataset.note) { rev[t.dataset.note].n = t.value; store.set("review", rev) }
   else if (t.dataset.bid) { S.bids[t.dataset.bid][t.dataset.k] = t.value; calcOut() }
